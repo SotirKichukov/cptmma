@@ -1,75 +1,136 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
   <url>
     <loc>https://cptmma.com/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://cptmma.com/rashguard</loc>
-    <lastmod>2026-10-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://cptmma.com/assets/img/og/home.png</image:loc>
+      <image:title>CPT MMA — MMA &amp; K1 Coaching Melbourne with Sotir Kichukov</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://cptmma.com/programs</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://cptmma.com/magnesium</loc>
-    <lastmod>2026-10-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://cptmma.com/assets/img/og/home.png</image:loc>
+      <image:title>CPT MMA Plans, Private Coaching &amp; Online Video Courses</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://cptmma.com/canine</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://cptmma.com/assets/img/og/canine.png</image:loc>
+      <image:title>Canine Personal Training — 1-on-1 Dog Training Melbourne</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cptmma.com/canine-record</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://cptmma.com/assets/img/og/canine.png</image:loc>
+      <image:title>CPT Canine Training Record — 10-Week Interactive Tracker</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cptmma.com/rashguard</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://cptmma.com/assets/img/gear/cpt-rashguard-front.jpg</image:loc>
+      <image:title>CPT Pro BJJ Rash Guard — Official Fight &amp; Training Gear (A$75)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cptmma.com/magnesium</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://cptmma.com/assets/img/og/magnesium.png</image:loc>
+      <image:title>Anchialo Natural Dual Magnesium Recovery Gels — CPT MMA</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://cptmma.com/intake</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://cptmma.com/assets/img/og/home.png</image:loc>
+      <image:title>CPT MMA Melbourne Trial &amp; Coaching Intake Form</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://cptmma.com/blog</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://cptmma.com/blog/anatomy-of-a-complete-fighter</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://cptmma.com/blog/pomorie-to-the-cage</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://cptmma.com/blog/recovery-and-minerals</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.80</priority>
+    <image:image>
+      <image:loc>https://cptmma.com/assets/img/og/blog.png</image:loc>
+      <image:title>The CPT Journal — MMA Coaching &amp; Recovery Notes Melbourne</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://cptmma.com/blog/start-mma-melbourne</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://cptmma.com/assets/img/og/blog-start-mma-melbourne.png</image:loc>
+      <image:title>How to Start MMA in Melbourne, Even If You Have Never Trained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cptmma.com/blog/anatomy-of-a-complete-fighter</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://cptmma.com/assets/img/og/blog-anatomy-of-a-complete-fighter.png</image:loc>
+      <image:title>Anatomy Of A Complete Fighter — CPT MMA</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cptmma.com/blog/pomorie-to-the-cage</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://cptmma.com/assets/img/og/blog-pomorie-to-the-cage.png</image:loc>
+      <image:title>Pomorie to the Cage: The Making of Sotir Kichukov</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cptmma.com/blog/recovery-and-minerals</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://cptmma.com/assets/img/og/blog-recovery-and-minerals.png</image:loc>
+      <image:title>Recovery, Sleep And Magnesium: The Quiet Work That Wins Fights</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://cptmma.com/blog/the-cpt-method</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <image:image>
+      <image:loc>https://cptmma.com/assets/img/og/blog-the-cpt-method.png</image:loc>
+      <image:title>The CPT Method: Train Like a Fighter, Move for Life</image:title>
+    </image:image>
   </url>
 </urlset>

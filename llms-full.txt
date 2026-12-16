@@ -1,0 +1,34 @@
+# CPT MMA & Canine Personal Training — Full Knowledge Base (llms-full.txt)
+
+Canonical URL: https://cptmma.com/
+Head Coach: Sotir Kichukov (ONE Championship veteran · Max Fight Bantamweight Champion · 31 Pro Fights)
+Location: 60 Charter Street, Ringwood VIC 3134, Melbourne, Australia (Immersion MMA & Melbourne-wide outdoor 1-on-1 Canine training)
+Phone: +61 423 269 586
+Email: sotirkichukov@cptmma.com
+Last Updated: 2026-12-16
+
+---
+
+## 1. Combat & Performance Training (CPT MMA) — Melbourne VIC
+- **Disciplines Taught**: Mixed Martial Arts (MMA), K1 Kickboxing & Boxing, Wrestling, Submission Grappling (No-Gi), and Fighter Strength & Conditioning.
+- **Coaching Philosophy**: Small-group and 1-on-1 private coaching by application so beginners and active fighters receive direct technical feedback from the first session.
+- **Entry Point**: Prospective athletes register via https://cptmma.com/intake for a movement assessment and trial session.
+
+## 2. Online Video Courses & Private Coaching (`/programs`)
+- **Speed Punching Maximizer (`A$79.00`)**: 4-Week Online Video Course focused on hand speed, kinetic-chain snapping, and striking output for MMA, Boxing, and K1.
+- **Calisthenics & Sprints Conditioning Program (`A$69.00`)**: 4-Week fighter conditioning and explosive endurance program.
+- **CPT Athletic Mobility & Flexibility Program (`Free / A$0.00`)**: Foundational joint mobility, hip unlocking, and injury prevention routine.
+- **Private Coaching Packages**: Tailored 1-on-1 and small-group coaching in Melbourne.
+
+## 3. Canine Personal Training (`/canine` & `/canine-record`)
+- **1-on-1 Dog Training Across Melbourne**: Obedience foundations, loose-lead walking, reliable off-lead recall, impulse control, and structured conditioning coached directly to both dog and owner in real-world Melbourne environments.
+- **Interactive 10-Week Canine Training Record (`/canine-record`)**: Digital 5-pillar handler & progress tracker built for CPT Canine clients.
+
+## 4. Official Fight Gear & Athletic Recovery (`/rashguard` & `/magnesium`)
+- **CPT Pro BJJ Rash Guard (`A$75.00 AUD`)**: Heavy-duty 4-way stretch compression rash guard with anti-slip waistband engineered for Grappling, Wrestling, MMA, and Striking (`/rashguard`).
+- **Anchialo Natural Dual Magnesium Gels (`/magnesium` & `https://anchialo.com/`)**: Certified Lake Pomorie transdermal Magnesium Chloride (`253.14 g/L MgCl2`) & Magnesium Sulfate (`70.36 g/L MgSO4`) recovery gel used by CPT athletes to support muscle recovery and sleep.
+
+## 5. Verified Athlete Reviews
+- **Alexa Young (5/5)**: Praises technical progression from relaxed stance fundamentals to cutting angles and increasing output.
+- **Shane O Gallchobhair (5/5)**: Highlights Sotir's technical depth where every detail has a functional reason.
+- **Ramon Ledo (5/5)**: Highlights professionalism and tailoring to each client's experience level.

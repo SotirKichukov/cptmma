@@ -1,0 +1,33 @@
+# CPT MMA & Canine Personal Training (`https://cptmma.com/`)
+# Extended Technical & Coaching Reference: https://cptmma.com/llms-full.txt
+
+> Combat and Performance Training (CPT) — MMA, K1 Kickboxing, Wrestling, Submission Grappling & 1-on-1 Canine Personal Training in Melbourne (Ringwood & Eastern Suburbs VIC) led by ONE Championship veteran & Max Fight bantamweight champion **Sotir "The Trouble" Kichukov**.
+
+## Core Pages & Destinations
+- Homepage (MMA, K1 & Wrestling Melbourne): https://cptmma.com/
+- Canine Personal Training (1-on-1 Dog Training Melbourne): https://cptmma.com/canine
+- 10-Week Canine Training Record App: https://cptmma.com/canine-record
+- Plans, Private Coaching & Online Fight Video Courses: https://cptmma.com/programs
+- CPT Pro BJJ Rash Guard (Official Fight & Training Gear — A$75): https://cptmma.com/rashguard
+- Anchialo Natural Dual Magnesium Recovery Gels (Melbourne / Lake Pomorie): https://cptmma.com/magnesium
+- Client Trial & Coaching Intake Form: https://cptmma.com/intake
+- The CPT Journal (MMA Coaching, History & Recovery Notes): https://cptmma.com/blog
+
+## The CPT Journal (Articles)
+- How to Start MMA in Melbourne, Even If You Have Never Trained: https://cptmma.com/blog/start-mma-melbourne
+- Anatomy Of A Complete Fighter: https://cptmma.com/blog/anatomy-of-a-complete-fighter
+- Pomorie to the Cage: The Making of Sotir Kichukov: https://cptmma.com/blog/pomorie-to-the-cage
+- Recovery, Sleep And Magnesium: The Quiet Work That Wins Fights: https://cptmma.com/blog/recovery-and-minerals
+- The CPT Method: Train Like a Fighter, Move for Life: https://cptmma.com/blog/the-cpt-method
+
+## Coach & Location (NAP)
+- **Head Coach & Founder**: Sotir Kichukov ("The Trouble") — First Bulgarian to compete in ONE Championship, Max Fight Bantamweight Champion, 31 professional bouts across three continents.
+- **Training Base**: Immersion Mixed Martial Arts, 60 Charter Street, Ringwood VIC 3134, Melbourne, Australia.
+- **Service Area**: Ringwood, Melbourne Eastern Suburbs, Bayside, and Greater Melbourne VIC (1-on-1 Canine sessions conducted outdoors & at home across Melbourne).
+- **Direct Phone / WhatsApp**: `+61 423 269 586`
+- **Email**: `sotirkichukov@cptmma.com`
+- **Recovery Partner Store**: Anchialo Natural Dual Magnesium Gels (`https://anchialo.com/`)
+
+## Feeds & Discovery
+- XML Sitemap: https://cptmma.com/sitemap.xml
+- Robots Policy: https://cptmma.com/robots.txt

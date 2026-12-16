@@ -1,20 +1,32 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-AU">
 <head>
 <meta charset="utf-8">
+<meta name="google-site-verification" content="G2RuPksRn9KZ88AvHmiol_yZ1x-yz3LFeHwcCuFgjvI" />
 <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover">
-<title>Intake Form | CPT MMA, Combat &amp; Performance Training</title>
-<meta name="description" content="Register your interest in training at CPT MMA in Melbourne. Tell Sotir your goal and he will be in touch about a trial session.">
-<meta property="og:title" content="Intake Form | CPT MMA">
-<meta property="og:description" content="Finding out more about you so we may be better prepared and customise our movement assessments to the individual.">
+<title>Intake Form | CPT MMA Melbourne Trial &amp; Coaching Application</title>
+<meta name="description" content="Register your interest in MMA, K1 kickboxing or 1-on-1 Canine training at CPT MMA in Melbourne &amp; Ringwood. Complete your intake so Sotir Kichukov can tailor your trial assessment.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<link rel="canonical" href="https://cptmma.com/intake">
+<meta property="og:title" content="Intake Form | CPT MMA Melbourne Trial &amp; Coaching Application">
+<meta property="og:description" content="Register your interest in MMA, K1 kickboxing or 1-on-1 Canine training with Sotir Kichukov in Melbourne &amp; Ringwood.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://cptmma.com/intake">
+<meta property="og:locale" content="en_AU">
 <meta property="og:image" content="https://cptmma.com/assets/img/og/home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CPT MMA Melbourne Intake &amp; Movement Assessment Application">
 <meta property="og:site_name" content="CPT MMA">
+<meta name="geo.region" content="AU-VIC">
+<meta name="geo.placename" content="Ringwood, Melbourne">
+<meta name="geo.position" content="-37.8136;144.9631">
+<meta name="ICBM" content="-37.8136, 144.9631">
 <meta name="theme-color" content="#080a09">
-<link rel="icon" href="./favicon.ico" sizes="32x32">
-<link rel="icon" href="./assets/img/cpt-favicon-512.png" type="image/png" sizes="512x512">
-<link rel="apple-touch-icon" href="./assets/img/apple-touch-icon.png">
-<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/img/cpt-favicon-512.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -26,7 +38,9 @@
 <script>if(!/[?&]reveal=1/.test(location.search))document.documentElement.classList.add('js')</script>
 <meta name="twitter:image" content="https://cptmma.com/assets/img/og/home.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://cptmma.com/intake#page","url":"https://cptmma.com/intake","name":"CPT MMA Intake Form","description":"First time client intake questionnaire for Combat and Performance Training with Sotir Kichukov in Melbourne.","isPartOf":{"@id":"https://cptmma.com/#website"},"about":{"@id":"https://cptmma.com/#business"}}</script>
+<meta name="twitter:title" content="Intake Form | CPT MMA Melbourne Trial &amp; Coaching Application">
+<meta name="twitter:description" content="Register your interest in MMA, K1 kickboxing or 1-on-1 Canine training with Sotir Kichukov in Melbourne &amp; Ringwood.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://cptmma.com/intake#page","url":"https://cptmma.com/intake","name":"CPT MMA Intake Form","inLanguage":"en-AU","description":"First time client intake questionnaire for Combat and Performance Training with Sotir Kichukov in Melbourne.","isPartOf":{"@id":"https://cptmma.com/#website"},"about":{"@id":"https://cptmma.com/#business"}},{"@type":"BreadcrumbList","@id":"https://cptmma.com/intake#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cptmma.com/"},{"@type":"ListItem","position":2,"name":"Intake Form","item":"https://cptmma.com/intake"}]}]}</script>
 
 <style>
 /* ===== Intake page — scoped so nothing else on the site is touched ===== */
@@ -786,7 +800,7 @@
         return { name: f.name, type: f.type, data: data };
       });
     })).then(function (files) {
-      return var cfg = window.CPT_CONFIG || { leadEmail: 'sotirkichukov@cptmma.com' };
+      var cfg = window.CPT_CONFIG || { leadEmail: 'sotirkichukov@cptmma.com' };
       var submitEndpoint = 'https://formsubmit.co/ajax/' + encodeURIComponent(cfg.leadEmail || 'sotirkichukov@cptmma.com');
       var intakePayload = {
         _subject: 'New CPT MMA Client Intake: ' + (answers.fullName || 'Athlete'),
@@ -796,7 +810,7 @@
       for (var k in answers) {
         intakePayload[k] = Array.isArray(answers[k]) ? answers[k].join(', ') : answers[k];
       }
-      fetch(submitEndpoint, {
+      return fetch(submitEndpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify(intakePayload)
